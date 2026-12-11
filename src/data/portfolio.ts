@@ -314,6 +314,7 @@ export const PORTFOLIO_DATA = {
       ],
       image: asset('assets/projects/news-bot.jpg'),
       imageAlt: 'Daily World News Email Bot pipeline and digest UI preview',
+      githubUrl: 'https://github.com/HariP-git/DailyNews',
     },
     {
       id: 'student-activity-platform',
